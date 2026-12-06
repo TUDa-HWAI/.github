@@ -32,13 +32,14 @@ For more information, visit our [Research Topics](https://www.etit.tu-darmstadt.
 ## 🚀 Selected Open-Source Projects
 
 Below are some of our research projects and open-source implementations.
+Project pages for our papers are collected at 🗂️ **[tuda-hwai.github.io/projects](https://tuda-hwai.github.io/projects/)**.
 
-| Project | Description |
-|---|---|
-| [CompressKV](https://github.com/TUDa-HWAI/CompressKV) | KV cache compression for efficient large language model inference |
-| [Basis Sharing](https://github.com/TUDa-HWAI/Basis_Sharing) | Cross-layer parameter sharing for large language model compression |
-| [NN2Logic](https://github.com/TUDa-HWAI/NN2Logic) | Conversion of neural networks into logic flows for edge computing |
-| [DiffLUT-Network](https://github.com/TUDa-HWAI/DiffLUT-Network) | Differentiable LUT-based neural network research |
+| Project | Description | Project page |
+|---|---|---|
+| [CompressKV](https://github.com/TUDa-HWAI/CompressKV) | KV cache compression for efficient large language model inference | [Page](https://tuda-hwai.github.io/projects/CompressKV/) |
+| [Basis Sharing](https://github.com/TUDa-HWAI/Basis_Sharing) | Cross-layer parameter sharing for large language model compression | [Page](https://tuda-hwai.github.io/projects/Basis_Sharing/) |
+| [NN2Logic](https://github.com/TUDa-HWAI/NN2Logic) | Conversion of neural networks into logic flows for edge computing | [Page](https://tuda-hwai.github.io/projects/NN2Logic/) |
+| [DiffLUT-Network](https://github.com/TUDa-HWAI/DiffLUT-Network) | Differentiable LUT-based neural network research | – |
 
 Explore all our repositories in the [TUDa-HWAI GitHub Organization](https://github.com/TUDa-HWAI?tab=repositories).
 
@@ -55,6 +56,7 @@ For a complete list of publications, please visit our official [Publications Pag
 ## 🔗 Useful Links
 
 - **Website:** [HWAI @ TU Darmstadt](https://www.etit.tu-darmstadt.de/hwai/welcome_hwai/index.en.jsp)
+- **Project pages:** [tuda-hwai.github.io/projects](https://tuda-hwai.github.io/projects/)
 - **Research:** [Research Topics](https://www.etit.tu-darmstadt.de/hwai/research_hwai/research_topics_hwai/index.en.jsp)
 - **Publications:** [Publication List](https://www.etit.tu-darmstadt.de/hwai/research_hwai/publications_hwai/index.en.jsp)
 - **Team:** [Research Group Members](https://www.etit.tu-darmstadt.de/hwai/team_hwai/index.en.jsp)

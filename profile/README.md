@@ -36,7 +36,7 @@ Project pages for our papers are collected at 🗂️ **[tuda-hwai.github.io/pro
 
 | Project | Description | Project page |
 |---|---|---|
-| [CompressKV](https://github.com/TUDa-HWAI/CompressKV) | KV cache compression for efficient large language model inference | [Page](https://tuda-hwai.github.io/projects/CompressKV/) |
+| [CompressKV](https://github.com/TUDa-HWAI/CompressKV-Official) | KV cache compression for efficient large language model inference | [Page](https://tuda-hwai.github.io/projects/CompressKV/) |
 | [Basis Sharing](https://github.com/TUDa-HWAI/Basis_Sharing) | Cross-layer parameter sharing for large language model compression | [Page](https://tuda-hwai.github.io/projects/Basis_Sharing/) |
 | [NN2Logic](https://github.com/TUDa-HWAI/NN2Logic) | Conversion of neural networks into logic flows for edge computing | [Page](https://tuda-hwai.github.io/projects/NN2Logic/) |
 | [DiffLUT-Network](https://github.com/TUDa-HWAI/DiffLUT-Network) | Differentiable LUT-based neural network research | – |

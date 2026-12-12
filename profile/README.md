@@ -37,6 +37,7 @@ Project pages for our papers are collected at 🗂️ **[tuda-hwai.github.io/pro
 | Project | Description | Project page |
 |---|---|---|
 | [FreeLong](https://github.com/TUDa-HWAI/FreeLong) | Training-free speculative decoding for long-context large language model inference | [Page](https://tuda-hwai.github.io/projects/FreeLong/) |
+| [SkimPrefill](https://github.com/TUDa-HWAI/SkimPrefill) | Faster prefill for vision-language models on long interleaved image-text inputs | [Page](https://tuda-hwai.github.io/projects/SkimPrefill/) |
 | [CompressKV](https://github.com/TUDa-HWAI/CompressKV-Official) | KV cache compression for efficient large language model inference | [Page](https://tuda-hwai.github.io/projects/CompressKV/) |
 | [Basis Sharing](https://github.com/TUDa-HWAI/Basis_Sharing) | Cross-layer parameter sharing for large language model compression | [Page](https://tuda-hwai.github.io/projects/Basis_Sharing/) |
 | [NN2Logic](https://github.com/TUDa-HWAI/NN2Logic) | Conversion of neural networks into logic flows for edge computing | [Page](https://tuda-hwai.github.io/projects/NN2Logic/) |

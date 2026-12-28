@@ -36,6 +36,7 @@ Project pages for our papers are collected at 🗂️ **[tuda-hwai.github.io/pro
 
 | Project | Description | Project page |
 |---|---|---|
+| [LEND](https://github.com/TUDa-HWAI/LEND) | Speculative decoding for inputs of up to 1M tokens, with drafters trained on at most 4K tokens | [Page](https://tuda-hwai.github.io/projects/LEND/) |
 | [FreeLong](https://github.com/TUDa-HWAI/FreeLong) | Training-free speculative decoding for long-context large language model inference | [Page](https://tuda-hwai.github.io/projects/FreeLong/) |
 | [SkimPrefill](https://github.com/TUDa-HWAI/SkimPrefill) | Faster prefill for vision-language models on long interleaved image-text inputs | [Page](https://tuda-hwai.github.io/projects/SkimPrefill/) |
 | [CompressKV](https://github.com/TUDa-HWAI/CompressKV-Official) | KV cache compression for efficient large language model inference | [Page](https://tuda-hwai.github.io/projects/CompressKV/) |
